@@ -1,0 +1,424 @@
+{
+  "source": "Synthetic demonstration ONLY (UCI unavailable)",
+  "raw": 80,
+  "unique": 80,
+  "synthetic": 80,
+  "split": {
+    "train": {
+      "total": 64,
+      "spam": 29
+    },
+    "validation": {
+      "total": 8,
+      "spam": 6
+    },
+    "test": {
+      "total": 8,
+      "spam": 5
+    }
+  },
+  "metrics": {
+    "Baseline": {
+      "clean": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ham_f1": 1.0,
+        "matrix": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "fpr": 0.0,
+        "fnr": 0.0,
+        "latency_mean": 0.3524731250053037,
+        "latency_median": 0.3160834999960116,
+        "latency_p95": 0.509766500005071,
+        "samples": 8
+      },
+      "modified": [
+        {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ham_f1": 1.0,
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "latency_mean": 0.2727640000088627,
+          "latency_median": 0.2614190000116423,
+          "latency_p95": 0.3482253000129276,
+          "samples": 8,
+          "category": "Case variation",
+          "drop_pp": 0.0
+        },
+        {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ham_f1": 1.0,
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "latency_mean": 0.2662322499986658,
+          "latency_median": 0.25059700000440444,
+          "latency_p95": 0.3739671499957352,
+          "samples": 8,
+          "category": "Whitespace",
+          "drop_pp": 0.0
+        },
+        {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ham_f1": 1.0,
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "latency_mean": 0.2616052499995192,
+          "latency_median": 0.24850399999820638,
+          "latency_p95": 0.35436600000622315,
+          "samples": 8,
+          "category": "Unicode normalization",
+          "drop_pp": 0.0
+        },
+        {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ham_f1": 1.0,
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "latency_mean": 0.2867253750018506,
+          "latency_median": 0.2707635000120945,
+          "latency_p95": 0.37751954998981313,
+          "samples": 8,
+          "category": "Punctuation / wording proxy",
+          "drop_pp": 0.0
+        }
+      ],
+      "mean_modified_recall": 1.0
+    },
+    "Stronger": {
+      "clean": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ham_f1": 1.0,
+        "matrix": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "fpr": 0.0,
+        "fnr": 0.0,
+        "latency_mean": 0.959836625000321,
+        "latency_median": 0.8630184999987023,
+        "latency_p95": 1.4313006500060508,
+        "samples": 8
+      },
+      "modified": [
+        {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ham_f1": 1.0,
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "latency_mean": 0.848558375000863,
+          "latency_median": 0.8687170000030164,
+          "latency_p95": 0.996517699994115,
+          "samples": 8,
+          "category": "Case variation",
+          "drop_pp": 0.0
+        },
+        {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ham_f1": 1.0,
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "latency_mean": 0.8245587499935425,
+          "latency_median": 0.791712999983929,
+          "latency_p95": 1.040253150004844,
+          "samples": 8,
+          "category": "Whitespace",
+          "drop_pp": 0.0
+        },
+        {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ham_f1": 1.0,
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "latency_mean": 0.8662006249977594,
+          "latency_median": 0.8064159999889853,
+          "latency_p95": 1.1286387499993111,
+          "samples": 8,
+          "category": "Unicode normalization",
+          "drop_pp": 0.0
+        },
+        {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ham_f1": 1.0,
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "latency_mean": 0.7386046249990841,
+          "latency_median": 0.7305029999855606,
+          "latency_p95": 0.8233897000053503,
+          "samples": 8,
+          "category": "Punctuation / wording proxy",
+          "drop_pp": 0.0
+        }
+      ],
+      "mean_modified_recall": 1.0
+    },
+    "Hardened": {
+      "clean": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ham_f1": 1.0,
+        "matrix": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "fpr": 0.0,
+        "fnr": 0.0,
+        "latency_mean": 0.9419888750024086,
+        "latency_median": 0.7988539999956856,
+        "latency_p95": 1.599174300019967,
+        "samples": 8
+      },
+      "modified": [
+        {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ham_f1": 1.0,
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "latency_mean": 1.0026601249997213,
+          "latency_median": 0.922630999994567,
+          "latency_p95": 1.317407650003588,
+          "samples": 8,
+          "category": "Case variation",
+          "drop_pp": 0.0
+        },
+        {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ham_f1": 1.0,
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "latency_mean": 0.9728092500012053,
+          "latency_median": 0.9205725000072107,
+          "latency_p95": 1.2343113499952096,
+          "samples": 8,
+          "category": "Whitespace",
+          "drop_pp": 0.0
+        },
+        {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ham_f1": 1.0,
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "latency_mean": 0.8709241250031141,
+          "latency_median": 0.854369999998994,
+          "latency_p95": 0.9658324000000107,
+          "samples": 8,
+          "category": "Unicode normalization",
+          "drop_pp": 0.0
+        },
+        {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "ham_f1": 1.0,
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "latency_mean": 0.8667950000038616,
+          "latency_median": 0.884196000001225,
+          "latency_p95": 0.9558338000118738,
+          "samples": 8,
+          "category": "Punctuation / wording proxy",
+          "drop_pp": 0.0
+        }
+      ],
+      "mean_modified_recall": 1.0
+    }
+  },
+  "timestamp": "2026-12-17 12:24:57 UTC",
+  "version": "1.0-demo",
+  "sha256": "06ba344c728bc1009334babe15014444104c0572fe5374bce7394f07215e84cf",
+  "ieee": "Awaiting licensed import",
+  "categories": {
+    "Legitimate": 40,
+    "Banking scam": 10,
+    "KYC scam": 3,
+    "Prize or lottery scam": 3,
+    "Delivery scam": 3,
+    "Job scam": 3,
+    "Loan scam": 3,
+    "Investment scam": 3,
+    "Government impersonation": 3,
+    "Customer-support impersonation": 3,
+    "Account-security scam": 3,
+    "Payment-related scam": 3
+  }
+}

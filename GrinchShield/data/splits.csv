@@ -1,0 +1,81 @@
+message,label,group,split
+A message claims your fictional bank account is locked and asks for secret credentials.,1,amessageclaimsyourfictionalbankaccountislockedandasksforsecretcredentials,train
+An alleged bank officer requests your PIN.,1,anallegedbankofficerrequestsyourpin,train
+A fake bank notice demands verification of a password.,1,afakebanknoticedemandsverificationofapassword,train
+You have won a fictional prize; a fee is requested.,1,youhavewonafictionalprizeafeeisrequested,train
+A lottery notice claims a cash reward requires an advance charge.,1,alotterynoticeclaimsacashrewardrequiresanadvancecharge,train
+A fictional KYC update requests confidential identity information.,1,afictionalkycupdaterequestsconfidentialidentityinformation,train
+An unverified notice threatens suspension unless KYC is renewed.,1,anunverifiednoticethreatenssuspensionunlesskycisrenewed,train
+A message demands a secret code for KYC verification.,1,amessagedemandsasecretcodeforkycverification,train
+A fake courier notice asks for card details.,1,afakecouriernoticeasksforcarddetails,train
+A supposed employer requests money before an interview.,1,asupposedemployerrequestsmoneybeforeaninterview,train
+An unknown promoter promises guaranteed investment returns.,1,anunknownpromoterpromisesguaranteedinvestmentreturns,train
+A fictional investment club demands an advance deposit.,1,afictionalinvestmentclubdemandsanadvancedeposit,train
+A supposed lender requests an upfront loan fee.,1,asupposedlenderrequestsanupfrontloanfee,train
+An unsolicited loan notice promises approval without checks for payment.,1,anunsolicitedloannoticepromisesapprovalwithoutchecksforpayment,train
+A fake finance agent asks for a processing charge before disbursement.,1,afakefinanceagentasksforaprocessingchargebeforedisbursement,train
+An alleged public office demands an unexpected fine.,1,anallegedpublicofficedemandsanunexpectedfine,train
+A fictional government agent threatens arrest unless paid.,1,afictionalgovernmentagentthreatensarrestunlesspaid,train
+A supposed tax officer requests secret banking details.,1,asupposedtaxofficerrequestssecretbankingdetails,train
+A fake support agent asks for remote access.,1,afakesupportagentasksforremoteaccess,train
+An unsolicited help desk requests a password.,1,anunsolicitedhelpdeskrequestsapassword,train
+An unknown sender requests an account recovery code.,1,anunknownsenderrequestsanaccountrecoverycode,train
+A fake security warning demands login credentials.,1,afakesecuritywarningdemandslogincredentials,train
+An alleged administrator threatens account closure unless a secret is shared.,1,anallegedadministratorthreatensaccountclosureunlessasecretisshared,train
+A stranger requests an unexpected transfer to release funds.,1,astrangerrequestsanunexpectedtransfertoreleasefunds,train
+Meet me at the library after class.,0,meetmeatthelibraryafterclass,train
+The meeting is moved to Tuesday.,0,themeetingismovedtotuesday,train
+Please bring your notebook tomorrow.,0,pleasebringyournotebooktomorrow,train
+Your appointment is confirmed for Monday.,0,yourappointmentisconfirmedformonday,train
+Happy birthday and have a great day.,0,happybirthdayandhaveagreatday,train
+I will call you after lunch.,0,iwillcallyouafterlunch,train
+Our project review is scheduled for Friday.,0,ourprojectreviewisscheduledforfriday,train
+The shop closes at six.,0,theshopclosesatsix,train
+Your library book is due next week.,0,yourlibrarybookisduenextweek,train
+We are going to the park today.,0,wearegoingtotheparktoday,train
+The team practice starts at five.,0,theteampracticestartsatfive,train
+Thanks for helping with the presentation.,0,thanksforhelpingwiththepresentation,train
+I have reached the station safely.,0,ihavereachedthestationsafely,train
+The lecture notes are on the portal.,0,thelecturenotesareontheportal,train
+Can we meet for coffee tomorrow?,0,canwemeetforcoffeetomorrow,train
+Your order is ready for collection at the store.,0,yourorderisreadyforcollectionatthestore,train
+The weather is pleasant this morning.,0,theweatherispleasantthismorning,train
+The school holiday begins next week.,0,theschoolholidaybeginsnextweek,train
+Please water the plants this evening.,0,pleasewatertheplantsthisevening,train
+The train is delayed by ten minutes.,0,thetrainisdelayedbytenminutes,train
+Our class starts at nine.,0,ourclassstartsatnine,train
+Your receipt is available in your account.,0,yourreceiptisavailableinyouraccount,train
+The doctor appointment was rescheduled.,0,thedoctorappointmentwasrescheduled,train
+We finished the report yesterday.,0,wefinishedthereportyesterday,train
+Please check the timetable for tomorrow.,0,pleasecheckthetimetablefortomorrow,train
+I left my umbrella at home.,0,ileftmyumbrellaathome,train
+The package arrived at reception.,0,thepackagearrivedatreception,train
+See you at the football match.,0,seeyouatthefootballmatch,train
+I will bring snacks for the meeting.,0,iwillbringsnacksforthemeeting,train
+நாளை வகுப்பில் சந்திப்போம்,0,நளவகபபலசநதபபம,train
+नकली बैंक संदेश गुप्त पिन मांगता है,1,नकलबकसदशगपतपनमगतह,train
+నకిలీ బ్యాంకు సందేశం రహస్య కోడ్ అడుగుతుంది,1,నకలబయకసదశరహసయకడఅడగతద,train
+రేపు తరగతిలో కలుద్దాం,0,రపతరగతలకలదద,train
+ನಕಲಿ ಬ್ಯಾಂಕ್ ಸಂದೇಶ ರಹಸ್ಯ ಸಂಖ್ಯೆ ಕೇಳುತ್ತದೆ,1,ನಕಲಬಯಕಸದಶರಹಸಯಸಖಯಕಳತತದ,train
+ನಾಳೆ ತರಗತಿಯಲ್ಲಿ ಭೇಟಿಯಾಗೋಣ,0,ನಳತರಗತಯಲಲಭಟಯಗಣ,train
+വ്യാജ ബാങ്ക് സന്ദേശം രഹസ്യ കോഡ് ചോദിക്കുന്നു,1,വയജബങകസനദശരഹസയകഡചദകകനന,train
+നാളെ ക്ലാസിൽ കാണാം,0,നളകലസൽകണ,train
+போலி bank message asks for PIN,1,பலbankmessageasksforpin,train
+நாளை class meeting,0,நளclassmeeting,train
+कल class meeting है,0,कलclassmeetingह,train
+A supposed parcel service requests an unexpected delivery fee.,1,asupposedparcelservicerequestsanunexpecteddeliveryfee,validation
+An alleged shipping service claims your parcel is held for payment.,1,anallegedshippingserviceclaimsyourparcelisheldforpayment,validation
+A fictional recruiter requests a registration fee for a job.,1,afictionalrecruiterrequestsaregistrationfeeforajob,validation
+A message claims risk free profits from a secret trading scheme.,1,amessageclaimsriskfreeprofitsfromasecrettradingscheme,validation
+A supposed technician demands a fee to fix an invented problem.,1,asupposedtechniciandemandsafeetofixaninventedproblem,validation
+The bus arrives at eight.,0,thebusarrivesateight,validation
+I bought groceries on the way home.,0,iboughtgroceriesonthewayhome,validation
+உங்கள் ரகசிய குறியீட்டை கேட்கும் போலி வங்கி செய்தி,1,உஙகளரகசயகறயடடகடகமபலவஙகசயத,validation
+A contest message promises an unclaimed jackpot.,1,acontestmessagepromisesanunclaimedjackpot,test
+An unsolicited job offer promises guaranteed income after payment.,1,anunsolicitedjobofferpromisesguaranteedincomeafterpayment,test
+A fake invoice demands immediate payment.,1,afakeinvoicedemandsimmediatepayment,test
+A suspicious refund notice asks for card credentials.,1,asuspiciousrefundnoticeasksforcardcredentials,test
+Dinner is ready at home.,0,dinnerisreadyathome,test
+Please send the assignment to our group.,0,pleasesendtheassignmenttoourgroup,test
+कल स्कूल में मिलते हैं,0,कलसकलममलतह,test
+नकली bank message asks for password,1,नकलbankmessageasksforpassword,test
